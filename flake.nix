@@ -2,17 +2,16 @@
   description = "Shared flake inputs (nixpkgs, flake-parts, treefmt-nix) for my flakes";
 
   inputs = {
-    # Pinned as of 2026-11-30, branch: nixos-unstable
+    # Upstream URLs are intentionally unpinned; the commits live in flake.lock
+    # and `just up` moves them.
     nixpkgs.url = "github:magic0whi/nixpkgs/nixos-unstable";
 
-    # Pinned as of 2026-11-12
     flake-parts = {
-      url = "github:hercules-ci/flake-parts/ea2630b7470978622c7689a1ff75d2b389175399";
+      url = "github:hercules-ci/flake-parts";
       inputs.nixpkgs-lib.follows = "nixpkgs";
     };
-    # Pinned as of 2026-11-29
     treefmt-nix = {
-      url = "github:numtide/treefmt-nix/36bb2486e0426bb2b4bee60f62378aa45f8a74e2";
+      url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
