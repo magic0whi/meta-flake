@@ -7,11 +7,11 @@
     nixpkgs.url = "github:magic0whi/nixpkgs/nixos-unstable";
 
     flake-parts = {
-      url = "github:hercules-ci/flake-parts";
+      url = "github:hercules-ci/flake-parts/ea2630b7470978622c7689a1ff75d2b389175399";
       inputs.nixpkgs-lib.follows = "nixpkgs";
     };
     treefmt-nix = {
-      url = "github:numtide/treefmt-nix";
+      url = "github:numtide/treefmt-nix/36bb2486e0426bb2b4bee60f62378aa45f8a74e2";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
