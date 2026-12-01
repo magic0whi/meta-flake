@@ -22,6 +22,7 @@
           };
           prettier = {
             enable = true;
+            settings.printWidth = const.lineWidth.hard;
             # package = pkgs.prettier.override { plugins = [ ... ]; };
           };
           just.enable = true;
