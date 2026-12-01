@@ -12,6 +12,9 @@ up:
 upp +input:
     nix flake update {{ input }}
 
+repl:
+    nix repl -f flake:nixpkgs
+
 # Show the resolved pins
 status:
     nix flake metadata
