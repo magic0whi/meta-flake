@@ -4,8 +4,11 @@
   inputs = {
     # Upstream URLs are intentionally unpinned; the commits live in flake.lock
     # and `just up` moves them.
-    nixpkgs.url = "git+https://git.proteus.eu.org/proteus/nixpkgs/?ref=nixos-unstable";
-
+    nixpkgs.url = # One of
+      "git+https://git.proteus.eu.org/proteus/nixpkgs/?ref=nixos-unstable"
+    # "github:magic0whi/nixpkgs/nixos-unstable"
+    # "path:/Users/proteus/Proteus/Projects-Ref/nosync/nixpkgs"
+    ;
     flake-parts = {
       url = "github:hercules-ci/flake-parts/ea2630b7470978622c7689a1ff75d2b389175399";
       inputs.nixpkgs-lib.follows = "nixpkgs";
