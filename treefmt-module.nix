@@ -22,7 +22,10 @@
           };
           prettier = {
             enable = true;
-            settings.printWidth = const.lineWidth.hard;
+            settings = {
+              printWidth = const.lineWidth.hard;
+              proseWrap = "always";
+            };
             # package = pkgs.prettier.override { plugins = [ ... ]; };
           };
           just.enable = true;
