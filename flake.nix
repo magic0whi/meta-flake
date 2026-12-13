@@ -17,14 +17,14 @@
       url = "github:numtide/treefmt-nix/36bb2486e0426bb2b4bee60f62378aa45f8a74e2";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # Pinned as of 2026-11-29, branch release-2.96
     # Pinned as of 2026-11-12
     lix-module = {
-      url = "https://git.lix.systems/lix-project/nixos-module/archive/9311ca94aac0ff3378ab4eea887284d11de94158.tar.gz";
+      url = "git+https://git.lix.systems/lix-project/nixos-module?rev=9311ca94aac0ff3378ab4eea887284d11de94158";
       inputs = {
         nixpkgs.follows = "nixpkgs";
+        # Pinned as of 2026-11-29, branch release-2.96
         lix = {
-          url = "https://git.lix.systems/lix-project/lix/archive/202b739704a2d3a8e7dfb4cdd53435adbac3d889.tar.gz";
+          url = "git+https://git.lix.systems/lix-project/lix?ref=release-2.96&rev=1a4493eca125f7f57225dfaab32db7ef9f43f8d9";
           inputs.nixpkgs.follows = "nixpkgs";
         };
       };
