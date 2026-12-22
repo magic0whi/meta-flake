@@ -50,11 +50,7 @@
         # - top level: `debug`,
         # - perSystem level: `allSystems`, `currentSystem`
         # debug = true;
-        systems = [
-          "aarch64-darwin"
-          "x86_64-linux"
-          "riscv64-linux"
-        ];
+        inherit (const) systems;
         imports = [
           ./const-module.nix
           pkgs-module
