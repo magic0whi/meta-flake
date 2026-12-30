@@ -82,6 +82,7 @@
       "locked": {
         "lastModified": 1791014283,
         "narHash": "sha256-7KBL8PF28zweSpAAb62Dxo1oznqGUiXLu4807aAFw4s=",
+        "ref": "refs/heads/main",
         "rev": "9311ca94aac0ff3378ab4eea887284d11de94158",
         "revCount": 189,
         "type": "git",
@@ -95,11 +96,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796000825,
-        "narHash": "sha256-GVsSl20IQyhRCpKSHskEOXCJfPA4akSmvKexUAgBwVM=",
+        "lastModified": 1798638180,
+        "narHash": "sha256-LZLYz1wrE8Ao/QuFArUPBkmuAS35azFG4ZWWVIfAlK8=",
         "ref": "nixos-unstable",
-        "rev": "36b637e1fb04b308b8720a4e7d2622ceec112298",
-        "revCount": 1129588,
+        "rev": "788bc8c1f03e5b3fd543aa8302af5a8063076f3b",
+        "revCount": 1153846,
         "type": "git",
         "url": "https://git.proteus.eu.org/proteus/nixpkgs/"
       },
