@@ -29,8 +29,9 @@
     flake-parts.lib.mkFlake { inherit inputs; } (
       { const, ... }:
       let
+        lix-overlay = import ./lix-overlay.nix;
         treefmt-module = import ./treefmt-module.nix { inherit const treefmt-nix; };
-        pkgs-module = import ./pkgs-module.nix { inherit nixpkgs; };
+        pkgs-module = import ./pkgs-module.nix { inherit nixpkgs lix-overlay; };
       in
       {
         # `debug = true` exposes flake parts:
@@ -46,6 +47,10 @@
 
         flake = {
           inherit const;
+          overlays = {
+            lix = lix-overlay;
+            default = lix-overlay;
+          };
           flakeModules = {
             treefmt = treefmt-module;
             pkgs = pkgs-module;
