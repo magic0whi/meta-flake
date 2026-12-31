@@ -10,11 +10,11 @@
     # "path:/Users/proteus/Proteus/Projects-Ref/nosync/nixpkgs"
     ;
     flake-parts = {
-      url = "github:hercules-ci/flake-parts/ea2630b7470978622c7689a1ff75d2b389175399";
+      url = "github:hercules-ci/flake-parts";
       inputs.nixpkgs-lib.follows = "nixpkgs";
     };
     treefmt-nix = {
-      url = "github:numtide/treefmt-nix/36bb2486e0426bb2b4bee60f62378aa45f8a74e2";
+      url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # Pinned as of 2026-11-12
