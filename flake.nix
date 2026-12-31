@@ -17,18 +17,6 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # Pinned as of 2026-11-12
-    lix-module = {
-      url = "git+https://git.lix.systems/lix-project/nixos-module?rev=9311ca94aac0ff3378ab4eea887284d11de94158";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        # Pinned as of 2026-11-29, branch release-2.96
-        lix = {
-          url = "git+https://git.lix.systems/lix-project/lix?ref=release-2.96&rev=1a4493eca125f7f57225dfaab32db7ef9f43f8d9";
-          inputs.nixpkgs.follows = "nixpkgs";
-        };
-      };
-    };
   };
 
   outputs =
@@ -36,14 +24,13 @@
       flake-parts,
       treefmt-nix,
       nixpkgs,
-      lix-module,
       ...
     }:
     flake-parts.lib.mkFlake { inherit inputs; } (
       { const, ... }:
       let
         treefmt-module = import ./treefmt-module.nix { inherit const treefmt-nix; };
-        pkgs-module = import ./pkgs-module.nix { inherit nixpkgs lix-module; };
+        pkgs-module = import ./pkgs-module.nix { inherit nixpkgs; };
       in
       {
         # `debug = true` exposes flake parts:
